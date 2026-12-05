@@ -21,8 +21,7 @@ function App() {
                 <Route path="/job-match" element={<ProtectedJobMatch />} />
                 <Route path="/applications" element={<ApplicationTracker />} />
                 <Route path="/interview-preparation" element={<InterviewPreparation />} />
-                <Route path="/admin" element={<AdminDashboard />}
-/>
+                <Route path="/admin" element={<AdminDashboard />} />
             </Routes>
         </BrowserRouter>
     )

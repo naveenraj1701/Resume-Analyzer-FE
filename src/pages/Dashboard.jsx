@@ -114,6 +114,7 @@ function Dashboard() {
                                 {initial}
                             </div>
                             <span className="text-sm font-medium text-slate-900">{name}</span>
+                           
                         </div>
 
                         <motion.button
